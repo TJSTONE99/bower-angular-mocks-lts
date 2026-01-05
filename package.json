@@ -1,33 +1,31 @@
 {
-  "name": "angular-mocks",
-  "version": "1.8.3",
-  "description": "AngularJS mocks for testing",
-  "main": "angular-mocks.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "name": "angular-mocks-lts",
+  "version": "1.8.4",
+  "description": "AngularJS Mocks LTS (Long Term Support) - AngularJS module for testing",
+  "license": "MIT",
+  "author": "Angular Core Team <angular-core+npm@google.com>",
+  "contributors": [
+    "Thomas Stone <stone.tj.99@hotmail.co.uk>"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/angular/angular.js.git"
+    "url": "https://github.com/TJSTONE99/angular.js-lts.git"
   },
   "keywords": [
-    "angular",
-    "framework",
-    "browser",
-    "mocks",
-    "testing",
-    "client-side"
+    "lts",
+    "angularjs",
+    "angular"
   ],
-  "author": "Angular Core Team <angular-core+npm@google.com>",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/angular/angular.js/issues"
+  "main": "angular-mocks.js",
+  "peerDependencies": {
+    "angular-lts": "1.8.4"
   },
-  "homepage": "http://angularjs.org",
   "jspm": {
     "shim": {
       "angular-mocks": {
-        "deps": ["angular"]
+        "deps": [
+          "angular"
+        ]
       }
     }
   }

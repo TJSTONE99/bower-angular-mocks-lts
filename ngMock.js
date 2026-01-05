@@ -1,2 +1,3 @@
-require('./angular-mocks');
-module.exports = 'ngMock';
+import './angular-mocks.js';
+
+export default window.ngMock;

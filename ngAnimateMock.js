@@ -1,2 +1,3 @@
-require('./angular-mocks');
-module.exports = 'ngAnimateMock';
+import './angular-mocks.js';
+
+export default window.ngAnimateMock;
